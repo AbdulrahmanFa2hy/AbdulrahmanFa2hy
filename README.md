@@ -1,41 +1,38 @@
-<h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-   Welcome to <em>Abdulrhman Fathy</em>'s profile! 
-  <img src="https://komarev.com/ghpvc/?username=AbdulrahmanFa2hy&style=flat-square&label=VIEWS">
-</h1>
+<p align="center"><img src="./assets/banner.svg" width="100%" alt="Abdulrahman Fathy — Founder at Hearabic and Software Engineer | عبدالرحمن فتحي"></p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=25&pause=1000&color=2196F3&center=true&width=435&lines=Front-End+Web+Developer+%28React+JS%29;Always+Learning+New+Things%21"
-      alt="Typing SVG"
-    />
-  </a>
-</p>
+<p align="center"><strong>I build Arabic-first products, AI agents and tools for businesses.</strong></p>
 
+<p align="center"><a href="https://hearabic.com/"><img src="./assets/hearabic.svg" height="23" alt="Hearabic"></a> <a href="https://www.linkedin.com/in/abdulrahmanfa2hy/"><img src="./assets/linkedin.svg" height="23" alt="LinkedIn"></a> <img src="https://komarev.com/ghpvc/?username=AbdulrahmanFa2hy&amp;style=for-the-badge&amp;color=45484d&amp;label=Profile+views" height="23" alt="Profile views"></p>
 
-<h2><img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="30">   
- Languages and Tools :</h2> 
+<h2>Current Projects</h2>
 
- 
-![HTML5](https://img.shields.io/badge/-HTML5-%23E44D27?style=flat-square&logo=html5&logoColor=ffffff)
-![CSS3](https://img.shields.io/badge/-CSS3-%231572B6?style=flat-square&logo=css3)
-![SASS](https://img.shields.io/badge/-SASS-CC6699?style=flat-square&logo=sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=Bootstrap)
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![React](https://img.shields.io/badge/-React-%23282C34?style=flat-square&logo=react)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=white)
-![RESTful APIs](https://img.shields.io/badge/-RESTful_APIs-4a90e2?style=flat-square&logo=api&logoColor=white)
-![Jira Software](https://img.shields.io/badge/-Jira_Software-0052CC?style=flat-square&logo=jira&logoColor=white)
- </p>
- 
-</br>
-<h2><img src="https://media.giphy.com/media/5WJ6SOKeNKrSzblU4R/giphy.gif" width=20> Contact Me</h2>
-<a href="https://www.linkedin.com/in/abdulrahmanfa2hy/" target="_blank"><img src="https://img.shields.io/badge/-Linked in-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:abdelrhman.fa2hy@gmail.com"><img  src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a> 
-<a href="https://wa.me/201158371316"><img src="https://img.shields.io/badge/-Whatsapp-075e54?style=for-the-badge&logo=Whatsapp&logoColor=white"></a>
-<br/>
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://hearabic.com/">Hearabic</a></strong>
+<p>Watch videos dubbed into the dialect you speak at home. Choose from Egyptian Arabic, Moroccan Darija and other Arabic dialects.</p>
+</td>
+<td width="50%" valign="top">
+<strong>Athar <bdi>أثر</bdi></strong>
+<p>Creative teams can browse ads from across the Middle East and North Africa, save examples and turn them into a brief for their market.</p>
+</td>
+</tr>
+</table>
+
+<p><strong>Kelmetein <bdi>كلمتين</bdi></strong> is a collection of Arabic party games. Pass one phone around the room, give clues and vote on who’s bluffing.</p>
+
+<h2>AI &amp; Automation</h2>
+
+<p>AI agents extract key details from incoming requests. Workflows in n8n use those details to update records, route requests for approval and keep customers informed. Teams spend less time copying data between apps and chasing updates.</p>
+
+<h2>Open Source</h2>
+
+<ul>
+<li><strong><a href="https://github.com/AbdulrahmanFa2hy/agent-skills">Agent Skills</a></strong> — Four reusable skills for brand naming, visual identity, bilingual UX writing and search visibility.</li>
+<li><strong><a href="https://github.com/AbdulrahmanFa2hy/monitor-Fader-App">Monitor Fader</a></strong> — A lightweight DisplayFusion alternative for multi-monitor setups on Windows. Built in C# to dim inactive screens, move windows and manage taskbars across displays.</li>
+<li><strong><a href="https://github.com/AbdulrahmanFa2hy/smoothscroll-open">SmoothScroll Open</a></strong> — A native Windows app written in Rust that lets you tune mouse-wheel scrolling for each app.</li>
+</ul>
+
+<h2>Tech Stack</h2>
+
+<p align="center"><img src="./assets/stack.svg" width="444" alt="Python, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Rust, C#, Node.js, n8n, Supabase, PostgreSQL, Docker, Cloudflare, Git and GitHub"></p>
